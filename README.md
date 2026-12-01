@@ -48,12 +48,12 @@ Total: **216,821** lines of code across **700** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 1 | 0 | 2 | 0 | 0 | 9 |
-| 90d | 2026-09-01 | 1 | 4 | 2 | 0 | 0 | 11 |
-| last180d | 2026-06-03 | 6 | 12 | 2 | 1 | 1 | 87 |
-| 360d | 2025-12-05 | 14 | 32 | 2 | 5 | 1 | 630 |
-| last720d | 2024-12-10 | 14 | 32 | 2 | 5 | 1 | 657 |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 1 | 0 | 2 | 0 | 0 | 9 |
+| 90d | 2026-09-02 | 1 | 3 | 2 | 0 | 0 | 11 |
+| last180d | 2026-06-04 | 6 | 12 | 2 | 1 | 1 | 87 |
+| 360d | 2025-12-06 | 14 | 32 | 2 | 5 | 1 | 630 |
+| last720d | 2024-12-11 | 14 | 32 | 2 | 5 | 1 | 657 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for kuku lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:01:59Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:48:48Z._
